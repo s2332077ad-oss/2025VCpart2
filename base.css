@@ -1,0 +1,26 @@
+@charset "utf-8";
+body h1 {
+    color: #A07555;
+    font-family: "MS Serif", "New York", serif;
+}
+.key {
+    color: #A2B45E;
+    background-color: #4D59B8;
+    font-size: x-large;
+}
+body p img {
+    border: 10px solid #7A603B;
+}
+.fonto {
+    font-family: YuGothic, "Yu Gothic medium", "Hiragino Sans", Meiryo, sans-serif;
+}
+
+body {
+    background-image: url(chou-xiang-dena-luto-huang-seno-you-huino-junotekusucha-bei-jing.jpg);
+}
+.key2 {
+    color: #BD1E21;
+    font-size: x-large;
+    font-family: "MS Serif", "New York", serif;
+    background-color: #D1B3B3;
+}
